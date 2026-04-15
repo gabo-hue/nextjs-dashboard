@@ -99,6 +99,7 @@ export async function deleteInvoice(id:string) {
 }
 
 export type State = {
+    message: string;
     errors?: {
         customerId?: string[];
         amount?: string[];
